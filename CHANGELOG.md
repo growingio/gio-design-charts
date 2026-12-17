@@ -1,3 +1,12 @@
+## [2.6.14](https://github.com/growingio/gio-design-charts/compare/v2.6.13...v2.6.14) (2026-12-17)
+
+
+### Bug Fixes
+
+* **dualAxises:** 修复双轴组合图legend交互; version 2.6.14 ([#407](https://github.com/growingio/gio-design-charts/issues/407)) ([82d2988](https://github.com/growingio/gio-design-charts/commit/82d2988f861672fec0a2a3f31726e4cce0ac03eb))
+* **legends:**  legends support hidden config; version 2.6.15 ([#409](https://github.com/growingio/gio-design-charts/issues/409)) ([a587216](https://github.com/growingio/gio-design-charts/commit/a587216bb523c4b3ec82c7875cdf07387bebe3e4))
+* narrow chart configuration types for TypeScript 4.9 ([bcf0baa](https://github.com/growingio/gio-design-charts/commit/bcf0baafa44085a115538b6e5fdcd67774b46f0e))
+
 ## [2.6.11](https://github.com/growingio/gio-design-charts/compare/v2.6.10...v2.6.11) (2026-03-11)
 
 
