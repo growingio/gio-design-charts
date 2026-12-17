@@ -1,5 +1,5 @@
 import { Chart, View } from '@antv/g2';
-import { cloneDeep, isObject, merge } from 'lodash';
+import { cloneDeep, merge } from 'lodash';
 import { ChartConfig } from '../../interfaces';
 import gioTheme from '../../theme/chart';
 
@@ -10,7 +10,7 @@ export const donutText = (title: string, subTitle: string | number, chart: Chart
   if (typeof theme === 'string' && theme === 'dark') {
     titleText = merge(cloneDeep(titleText), { style: { fill: '#ffffff' } });
     countText = merge(cloneDeep(countText), { style: { fill: '#ffffff' } });
-  } else if (isObject(theme)) {
+  } else if (theme && typeof theme === 'object') {
     titleText = merge(cloneDeep(titleText), theme?.gio?.annotation?.text?.title || {});
     countText = merge(cloneDeep(countText), theme?.gio?.annotation?.text?.count || {});
   }
