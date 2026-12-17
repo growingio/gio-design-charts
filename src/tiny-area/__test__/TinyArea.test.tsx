@@ -1,5 +1,5 @@
 import React from 'react';
-import { act, render } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
 import TinyArea from '../TinyArea';
 
 describe('TinyArea Chart', () => {
@@ -15,8 +15,6 @@ describe('TinyArea Chart', () => {
         }}
       />
     );
-    act(() => {
-      // expect(screen.getByTestId(baldTestId)).toBeTruthy();
-    });
+    expect(screen.getByTestId('bald-layout')).toBeTruthy();
   });
 });
