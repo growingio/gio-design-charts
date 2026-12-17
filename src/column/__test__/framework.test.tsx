@@ -17,7 +17,7 @@ const legendTestId = 'legend-layout';
 describe('column fromework', () => {
   const column = new ColumnCls();
 
-  beforeAll(() => {
+  test('renders the legend layout', () => {
     config.type = ChartType.COLUMN;
     const newData = [
       { name: '页面浏览的总数量', value: 120124 },
@@ -29,6 +29,7 @@ describe('column fromework', () => {
         <LegendLayout config={config} title={title} data={newData} legendList={legendList || []} chart={column} />
       </IntlProvider>
     );
+    expect(screen.getByTestId(legendTestId)).toBeTruthy();
   });
 
   // test('render', async () => {

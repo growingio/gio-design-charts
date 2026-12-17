@@ -19,7 +19,7 @@ const legendTestId = 'legend-layout';
 describe('Bar Fromework', () => {
   const barCls = new BarCls();
 
-  beforeAll(() => {
+  test('renders the legend layout', () => {
     config.type = ChartType.BAR;
     const newData = [
       { name: '页面浏览的总数量', value: 120124 },
@@ -31,6 +31,7 @@ describe('Bar Fromework', () => {
         <LegendLayout config={config} title={title} data={newData} legendList={legendList || []} chart={barCls} />
       </IntlProvider>
     );
+    expect(screen.getByTestId(legendTestId)).toBeTruthy();
   });
 
   // test('render', async () => {

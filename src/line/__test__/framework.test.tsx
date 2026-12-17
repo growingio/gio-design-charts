@@ -16,13 +16,14 @@ const testid = 'legend-layout';
 
 describe('Line fromework', () => {
   const line = new LineCls();
-  beforeAll(() => {
+  test('renders the legend layout', () => {
     config.type = ChartType.LINE;
     render(
       <IntlProvider locale="zh-CH" messages={{}}>
         <LegendLayout config={config} title={title} data={data} legendList={legendList || []} chart={line} />
       </IntlProvider>
     );
+    expect(screen.getByTestId(testid)).toBeTruthy();
   });
 
   // test('render', async () => {
